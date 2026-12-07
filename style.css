@@ -76,6 +76,6 @@
 @keyframes ls-open { from { opacity: 0; clip-path: inset(0 100% 0 0); } to { opacity: 1; clip-path: inset(0); } }
 @keyframes ls-rule { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) {
-  .landing *, .landing *::before, .landing *::after { animation: none !important; transition: none !important; }
-  .landing .entry:is(:hover,:focus-visible)::after, .landing .entry:active { transform: none; }
+  html:not(.motion-force) .landing *, html:not(.motion-force) .landing *::before, html:not(.motion-force) .landing *::after { animation: none !important; transition: none !important; }
+  html:not(.motion-force) .landing .entry:is(:hover,:focus-visible)::after, html:not(.motion-force) .landing .entry:active { transform: none; }
 }
