@@ -11,7 +11,7 @@
       document.documentElement.classList.add('motion-force');
     }
   </script>
-  <link rel="stylesheet" href="style.css?v=polar-motion-2">
+  <link rel="stylesheet" href="style.css?v=terminal-grid-1">
   <script src="site.js?v=polar-motion-1" defer></script>
 </head>
 <body class="landing" data-title-ko="빛을 찾는 자들 | LIGHTSEEKER" data-title-en="Home | LIGHTSEEKER">
@@ -26,14 +26,31 @@
     <div class="brand-frame">
       <img class="brand-image" src="assets/lightseeker.webp" alt="" width="1672" height="1672">
     </div>
-    <div data-language="ko" lang="ko">
-      <div class="home-intro">
-        <h1>빛을 찾는 자들</h1>
-        <p class="intro">독자 세계관에서 플레이어의 선택과 관계로 이야기를 만드는 롤플레잉 커뮤니티.</p>
-        <a class="entry" href="https://discord.gg/USFQURnUVS">Discord 입장</a>
-      </div>
-      <section class="verification">
-        <h2>계정 인증</h2>
+    <div class="terminal" data-language="ko" lang="ko">
+        <div class="terminal-heading">
+          <span class="terminal-kicker"><span class="terminal-square" aria-hidden="true"></span> LIGHTSEEKER / ACCESS TERMINAL</span>
+          <h1>빛을 찾는 자들</h1>
+          <p class="intro">독자 세계관에서 플레이어의 선택과 관계로 이야기를 만드는 롤플레잉 커뮤니티.</p>
+        </div>
+        <div class="terminal-grid">
+          <a class="entry terminal-tile" href="https://discord.gg/USFQURnUVS">
+            <span class="tile-meta">01 / COMMUNITY</span>
+            <span class="tile-main">Discord</span>
+            <span class="tile-sub">서버 입장</span>
+          </a>
+          <a class="terminal-tile policy-tile" data-local href="terms.html">
+            <span class="tile-meta">02 / DOCUMENT</span><svg aria-hidden="true" class="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M13 5h15l8 8v30H13zM28 5v9h8M18 22h13M18 28h13M18 34h9"/></svg>
+            <span class="tile-main">Terms</span>
+            <span class="tile-sub">이용약관</span>
+          </a>
+          <a class="terminal-tile policy-tile" data-local href="privacy.html">
+            <span class="tile-meta">03 / DOCUMENT</span><svg aria-hidden="true" class="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M24 5 39 11v12c0 9-7 16-15 20C16 39 9 32 9 23V11zM18 24h12v10H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg>
+            <span class="tile-main">Privacy</span>
+            <span class="tile-sub">개인정보처리방침</span>
+          </a>
+        </div>
+      <section class="verification terminal-tile">
+        <div class="verification-heading"><span class="tile-meta">04 / ACCOUNT LINK</span><h2>Verification <span>계정 인증</span></h2></div>
         <ol>
           <li><a data-local href="terms.html">이용약관</a> 및 <a data-local href="privacy.html">개인정보처리방침</a>을 확인합니다.</li>
           <li>Discord 서버에서 <code>/verify</code>를 실행하고 이용 조건 및 개인정보 처리와 국외 이전 안내를 확인합니다.</li>
@@ -42,14 +59,31 @@
         <p class="small">인증 링크는 10분간 유효합니다. 타인과 공유하지 마세요.</p>
       </section>
     </div>
-    <div data-language="en" lang="en" hidden>
-      <div class="home-intro">
-        <h1>Those who seek the light</h1>
-        <p class="intro">An independent roleplaying community where players shape the story through their choices and relationships.</p>
-        <a class="entry" href="https://discord.gg/USFQURnUVS">Join Discord</a>
-      </div>
-      <section class="verification">
-        <h2>Account verification</h2>
+    <div class="terminal" data-language="en" lang="en" hidden>
+        <div class="terminal-heading">
+          <span class="terminal-kicker"><span class="terminal-square" aria-hidden="true"></span> LIGHTSEEKER / ACCESS TERMINAL</span>
+          <h1>Those who seek the light</h1>
+          <p class="intro">An independent roleplaying community where players shape the story through their choices and relationships.</p>
+        </div>
+        <div class="terminal-grid">
+          <a class="entry terminal-tile" href="https://discord.gg/USFQURnUVS">
+            <span class="tile-meta">01 / COMMUNITY</span>
+            <span class="tile-main">Discord</span>
+            <span class="tile-sub">Join the server</span>
+          </a>
+          <a class="terminal-tile policy-tile" data-local href="terms.html">
+            <span class="tile-meta">02 / DOCUMENT</span><svg aria-hidden="true" class="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M13 5h15l8 8v30H13zM28 5v9h8M18 22h13M18 28h13M18 34h9"/></svg>
+            <span class="tile-main">Terms</span>
+            <span class="tile-sub">Terms of Service</span>
+          </a>
+          <a class="terminal-tile policy-tile" data-local href="privacy.html">
+            <span class="tile-meta">03 / DOCUMENT</span><svg aria-hidden="true" class="tile-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"><path d="M24 5 39 11v12c0 9-7 16-15 20C16 39 9 32 9 23V11zM18 24h12v10H18zM20 24v-4a4 4 0 0 1 8 0v4"/></svg>
+            <span class="tile-main">Privacy</span>
+            <span class="tile-sub">Privacy Policy</span>
+          </a>
+        </div>
+      <section class="verification terminal-tile">
+        <div class="verification-heading"><span class="tile-meta">04 / ACCOUNT LINK</span><h2>Verification <span>Account linking</span></h2></div>
         <ol>
           <li>Read the <a data-local href="terms.html">Terms of Service</a> and <a data-local href="privacy.html">Privacy Policy</a>.</li>
           <li>Run <code>/verify</code> in the Discord server and review the terms, privacy processing and international transfer notices.</li>
