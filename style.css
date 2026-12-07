@@ -133,28 +133,32 @@ html:has(.landing) {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .brand-frame::after {
+  .landing-enter .brand-frame::after {
     position: absolute;
     z-index: 2;
     inset: 0 0 auto;
     height: 22%;
     pointer-events: none;
     content: "";
-    background: linear-gradient(transparent, #a9dde926 95%, #a9dde980);
+    background: linear-gradient(transparent, #a9dde94a calc(100% - 2px), #c6f3ff);
     opacity: 0;
-    animation: landing-scan 760ms ease-out;
+    animation: landing-scan 1050ms linear 120ms both;
   }
 
-  .landing .home-intro {
-    animation: landing-reveal 340ms ease-out 70ms both;
+  .landing-enter .brand-image {
+    animation: landing-signal 650ms ease-out 100ms both;
   }
 
-  .landing .verification {
-    animation: landing-reveal 380ms ease-out 140ms both;
+  .landing-enter .home-intro {
+    animation: landing-reveal 540ms ease-out 240ms both;
   }
 
-  .landing .verification::before {
-    animation: landing-rule 460ms ease-out 140ms both;
+  .landing-enter .verification {
+    animation: landing-reveal 560ms ease-out 370ms both;
+  }
+
+  .landing-enter .verification::before {
+    animation: landing-rule 540ms ease-out 370ms both;
   }
 
   .landing :is(.entry, [data-switch]) {
@@ -164,13 +168,18 @@ html:has(.landing) {
 }
 
 @keyframes landing-scan {
-  from { opacity: .55; transform: translateY(-100%); }
-  75% { opacity: .65; }
+  from { opacity: 0; transform: translateY(-100%); }
+  12%, 82% { opacity: .9; }
   to { opacity: 0; transform: translateY(455%); }
 }
 
+@keyframes landing-signal {
+  from { opacity: .35; }
+  to { opacity: 1; }
+}
+
 @keyframes landing-reveal {
-  from { opacity: .68; transform: translateY(5px); }
+  from { opacity: .35; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
