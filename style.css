@@ -143,3 +143,7 @@
   html:not(.motion-force) .landing a.terminal-tile:is(:hover,:focus-visible,:active),
   html:not(.motion-force) .landing .policy-tile:hover .tile-icon { transform:none; }
 }
+
+/* Shared header wordmark; preserve its native aspect ratio. */
+header .home { display:flex; align-items:center; min-width:0; }
+header .header-wordmark { display:block; width:clamp(134px,20vw,205px); max-width:100%; height:auto; }
